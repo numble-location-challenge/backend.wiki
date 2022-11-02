@@ -1,3 +1,6 @@
+- [문서]
+  - [팀 규칙 및 컨벤션](https://github.com/numble-location-challenge/backend/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99-%EB%B0%8F-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
 - [회의록]
   - [2022.10.25.회의록](https://github.com/numble-location-challenge/backend/wiki/2022.10.25.%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [2022.10.26.회의록](https://github.com/numble-location-challenge/backend/wiki/2022.10.26.%ED%9A%8C%EC%9D%98%EB%A1%9D)
