@@ -7,7 +7,7 @@
 
 - **[설계]**
   - [요구사항 정리](https://github.com/numble-location-challenge/backend/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EB%A6%AC)
-  - [RDB 설계 - 진행 중](https://www.notion.so/991095d27d634a77b3e165b39e9fbaea)
+  - [DB 설계](https://www.notion.so/DB-d0656ed726384bd0832a0304510a911f)
   - [API 설계](https://www.notion.so/9794dcbdba3241c0bc8db52c0c33a172)
 
 - **[회의록]**
