@@ -1,5 +1,7 @@
 > 프로젝트 끝나고 문서 일부를 README에 모아서 정리할 예정
 
+- **[일정 확인](https://www.notion.so/BE-83fc9906a8ce46f4967760c39c4fc4c2)**
+
 - **[팀 문서]**
   - [팀 규칙 및 컨벤션](https://github.com/numble-location-challenge/backend/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99-%EB%B0%8F-%EC%BB%A8%EB%B2%A4%EC%85%98)
   - [파트 분배](https://github.com/numble-location-challenge/backend/wiki/%ED%8C%8C%ED%8A%B8-%EB%B6%84%EB%B0%B0)
