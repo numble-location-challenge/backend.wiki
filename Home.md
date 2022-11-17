@@ -20,3 +20,5 @@
   - [2022.11.08.정기 회의록](https://github.com/numble-location-challenge/backend/wiki/2022.11.08.-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 - **[기술 & 이슈 정리]**
+  - [Swagger3를 openAPI로 Spring에 적용해보자~](#)
+  - 
